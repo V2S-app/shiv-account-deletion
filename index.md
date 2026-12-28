@@ -1,6 +1,6 @@
 # Shiv by V2S — Account deletion
 
-> DRAFT — Do not publish until the details below are verified.
+**DRAFT — Do not publish until the remaining details are verified.**
 
 ## Delete in the app
 
@@ -8,8 +8,7 @@ In Shiv, open **Your Account**, select **Delete My Account**, and confirm **Dele
 
 ## Request deletion without the app
 
-[Confirm the monitored request channel and the information needed to identify the account safely.]
-Proposed contact to verify: v2s.hp3909@gmail.com (listed as support on Google Play).
+Email **v2s.hp3909@gmail.com** to request deletion of your Shiv account. Include the account identifier you use to sign in. Do not include your password or OTP.
 
 ## Data deleted and retained
 
